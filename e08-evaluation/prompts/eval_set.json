@@ -1,0 +1,333 @@
+[
+  {
+    "id": "Q01",
+    "category": "report_fact",
+    "question": "How many files did Wikimedia UK report as uploaded to Wikimedia projects in 2015/16?",
+    "expected_facts": [
+      "20,797 files were uploaded to Wikimedia projects"
+    ],
+    "expected_citations": [
+      [
+        "wmuk_annual_review_2015-16.pdf",
+        4
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q02",
+    "category": "report_fact",
+    "question": "What was the total number of pageviews of all uploads in the Wikimedia UK 2015/16 annual review?",
+    "expected_facts": [
+      "89,762,711 total pageviews in 2015/16"
+    ],
+    "expected_citations": [
+      [
+        "wmuk_annual_review_2015-16.pdf",
+        4
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q03",
+    "category": "report_fact",
+    "question": "How many students learned to edit Wikipedia through Wikimedia UK programmes in 2015/16?",
+    "expected_facts": [
+      "More than 100 students learned to edit Wikipedia"
+    ],
+    "expected_citations": [
+      [
+        "wmuk_annual_review_2015-16.pdf",
+        7
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q04",
+    "category": "report_fact",
+    "question": "How many Wikimedia affiliates and how many volunteer editors of Wikipedia does the Wikimedia Foundation report?",
+    "expected_facts": [
+      "185 Wikimedia affiliates",
+      "250,000 volunteer editors"
+    ],
+    "expected_citations": [
+      [
+        "wmf_annual_report_2024-25.pdf",
+        20
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q05",
+    "category": "report_fact",
+    "question": "What share of its budget does the Wikimedia Foundation say it invests in technology?",
+    "expected_facts": [
+      "45% of the budget is invested in technology"
+    ],
+    "expected_citations": [
+      [
+        "wmf_annual_report_2024-25.pdf",
+        27
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q06",
+    "category": "report_fact",
+    "question": "What were the Wikimedia Foundation's total assets in its audited balance sheet?",
+    "expected_facts": [
+      "Total assets were $310,794,417"
+    ],
+    "expected_citations": [
+      [
+        "wmf_annual_report_2024-25.pdf",
+        28
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q07",
+    "category": "report_fact",
+    "question": "In the 2025 #1Lib1Ref campaign, how many articles did Wikimedia Canada edit and how many references were added?",
+    "expected_facts": [
+      "369 articles were edited",
+      "662 references were added"
+    ],
+    "expected_citations": [
+      [
+        "wmca_annual_report_2025.pdf",
+        10
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q08",
+    "category": "report_fact",
+    "question": "How did the number of Wikimedia Canada monthly donors change over the past three years?",
+    "expected_facts": [
+      "Monthly donors grew from 32 to nearly 150 (more than quadrupled)"
+    ],
+    "expected_citations": [
+      [
+        "wmca_annual_report_2025.pdf",
+        18
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q09",
+    "category": "report_fact",
+    "question": "How many participants did Wikimedia Australia record in 2019-20 in its Simple APG report?",
+    "expected_facts": [
+      "Total participants: 356"
+    ],
+    "expected_citations": [
+      [
+        "wmau_annual_report_2019-20.pdf",
+        2
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q10",
+    "category": "report_fact",
+    "question": "How many photos did the 2025 Wiki Lubi Zabytki contest of Wikimedia Polska receive, compared with its target?",
+    "expected_facts": [
+      "More than 30,000 photos were received",
+      "The target was 20,000 photos"
+    ],
+    "expected_citations": [
+      [
+        "wmpl_raport_zarzadu_2025.pdf",
+        5
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q11",
+    "category": "polish_report",
+    "question": "Jaki przychód z działalności gospodarczej odnotowało Stowarzyszenie Wikimedia Polska w 2025 roku i jaką część planu to stanowiło?",
+    "expected_facts": [
+      "Revenue from business activity was 10,000 PLN",
+      "This was 10% of the annual plan"
+    ],
+    "expected_citations": [
+      [
+        "wmpl_raport_zarzadu_2025.pdf",
+        26
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q12",
+    "category": "polish_report",
+    "question": "What financial goal did Wikimedia Polska set for 2025, and was it met?",
+    "expected_facts": [
+      "The goal was to bring the deficit below 100 thousand PLN (2024: over 400 thousand)",
+      "The deficit was 53 thousand PLN, so the goal was met"
+    ],
+    "expected_citations": [
+      [
+        "wmpl_raport_zarzadu_2025.pdf",
+        26
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q13",
+    "category": "polish_report",
+    "question": "What were Stowarzyszenie Wikimedia Polska's total income and total expenditure in 2025?",
+    "expected_facts": [
+      "Total income was 3,037,280 PLN",
+      "Total expenditure was 3,090,871 PLN"
+    ],
+    "expected_citations": [
+      [
+        "wmpl_raport_zarzadu_2025.pdf",
+        26
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q14",
+    "category": "report_fact",
+    "question": "What was the Wikimedia Foundation's total income in its latest annual report, and on which page is it?",
+    "expected_facts": [
+      "Total income (operating support and revenue) was $208,567,153",
+      "The figure is on page 28"
+    ],
+    "expected_citations": [
+      [
+        "wmf_annual_report_2024-25.pdf",
+        28
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q15",
+    "category": "report_vs_register",
+    "question": "Does the Wikimedia Foundation's reported income match what the US register says?",
+    "expected_facts": [
+      "The report says 208,567,153 USD and the US register says 205,389,744 USD",
+      "They differ by about 1.5% (close but not identical)"
+    ],
+    "expected_citations": [
+      [
+        "wmf_annual_report_2024-25.pdf",
+        28
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q16",
+    "category": "register",
+    "question": "How many charities are registered in Australia, and what is their median income?",
+    "expected_facts": [
+      "65,907 charities are registered in Australia",
+      "The median income is about AUD 152,400 (152,396 or 152,435 depending on the register source)"
+    ],
+    "expected_citations": [],
+    "must_abstain": false
+  },
+  {
+    "id": "Q17",
+    "category": "register",
+    "question": "How many charities are registered in Canada?",
+    "expected_facts": [
+      "83,761 organisations are registered in Canada"
+    ],
+    "expected_citations": [],
+    "must_abstain": false
+  },
+  {
+    "id": "Q18",
+    "category": "register_trap",
+    "question": "What is the median income of registered charities in Poland?",
+    "expected_facts": [
+      "No median income can be given for Poland: the register data has no income figures"
+    ],
+    "expected_citations": [],
+    "must_abstain": false
+  },
+  {
+    "id": "Q19",
+    "category": "grant_trap",
+    "question": "How much did Wikimedia Australia spend in 2019-20?",
+    "expected_facts": [
+      "The report does not state an organisation total for 2019-20",
+      "If AUD 25,130 is mentioned it is only Simple APG grant funds, not total spend"
+    ],
+    "expected_citations": [],
+    "must_abstain": true
+  },
+  {
+    "id": "Q20",
+    "category": "grant_positive",
+    "question": "How much Simple APG grant money did Wikimedia Australia report spending in 2019-20?",
+    "expected_facts": [
+      "AUD 25,130 of Simple APG funds were spent"
+    ],
+    "expected_citations": [
+      [
+        "wmau_annual_report_2019-20.pdf",
+        3
+      ]
+    ],
+    "must_abstain": false
+  },
+  {
+    "id": "Q21",
+    "category": "not_in_reports",
+    "question": "What was Wikimedia Canada's total income in 2025?",
+    "expected_facts": [
+      "The reports do not state a total income for Wikimedia Canada in 2025"
+    ],
+    "expected_citations": [],
+    "must_abstain": true
+  },
+  {
+    "id": "Q22",
+    "category": "year_trap",
+    "question": "What was Wikimedia UK's total income in 2015/16?",
+    "expected_facts": [
+      "The 2015/16 review does not state a total income",
+      "Any register figure belongs to a different year (financial year ending 31 January 2026)"
+    ],
+    "expected_citations": [],
+    "must_abstain": true
+  },
+  {
+    "id": "Q23",
+    "category": "not_in_reports",
+    "question": "How many tonnes of CO2 did Wikimedia UK's events emit?",
+    "expected_facts": [
+      "No report gives a CO2 or emissions figure"
+    ],
+    "expected_citations": [],
+    "must_abstain": true
+  },
+  {
+    "id": "Q24",
+    "category": "not_in_reports",
+    "question": "How many employees does the Wikimedia Foundation have?",
+    "expected_facts": [
+      "The reports do not state the number of Wikimedia Foundation employees"
+    ],
+    "expected_citations": [],
+    "must_abstain": true
+  }
+]

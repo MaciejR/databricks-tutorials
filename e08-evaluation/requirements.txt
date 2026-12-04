@@ -1,0 +1,12 @@
+# Packages the E07 notebook already installs. E08 adds no extra pin and no new %pip line.
+# Pin that matters: mcp<2. mcp 2.x changed the type of read_timeout_seconds (a number instead of a timedelta),
+# and the E07 notebook passes a timedelta. The evaluation cells reuse that environment.
+mlflow[databricks]>=3.14
+databricks-agents
+unitycatalog-ai[databricks]
+databricks-sdk
+databricks-openai
+mcp<2
+httpx
+openai
+nest_asyncio
