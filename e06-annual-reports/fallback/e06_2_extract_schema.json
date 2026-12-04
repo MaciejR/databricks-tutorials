@@ -1,0 +1,56 @@
+{
+  "organisation": {
+    "type": "string",
+    "description": "Name of the organisation that published the report, as written in the report"
+  },
+  "organisation_country": {
+    "type": "string",
+    "description": "Country of the organisation: the country where it is registered, based or headquartered, as indicated by the report"
+  },
+  "report_title": {
+    "type": "string",
+    "description": "Title of the report exactly as written, in the original language; do not translate"
+  },
+  "report_period": {
+    "type": "string",
+    "description": "The period the report covers, exactly as written in the report, in the original language; do not translate"
+  },
+  "period_start_year": {
+    "type": "integer",
+    "description": "First calendar year covered by the report period"
+  },
+  "total_income": {
+    "type": "number",
+    "description": "Organisation-level total income for the report period, exactly as the report states it (for example total operating support and revenue, total income, przychody). Use only a total the report itself states for the whole organisation. Never sum grants, line items, project or programme costs. Never estimate, round, inflate, or use a figure the report attaches to a different year. Null if the report states no organisation-level total, including short narratives or annual reviews without full accounts, and amounts covering only a single grant, fund or programme."
+  },
+  "income_page": {
+    "type": "integer",
+    "description": "Page number taken from the [Page N] marker where the stated income total appears; null if no income total is stated"
+  },
+  "total_expenditure": {
+    "type": "number",
+    "description": "Organisation-level total expenditure for the report period, exactly as the report states it (for example total operating expenses, total expenditure, koszty). Same rules as for income: only a total the report itself states for the whole organisation, never sums of line items, grants or programme costs, never estimated and never from a different year. Null if not stated."
+  },
+  "expenditure_page": {
+    "type": "integer",
+    "description": "Page number taken from the [Page N] marker where the stated expenditure total appears; null if no expenditure total is stated"
+  },
+  "currency": {
+    "type": "string",
+    "description": "Currency of the stated totals as an ISO 4217 code, for example GBP, PLN, USD, EUR, CAD, AUD; null if no total is stated"
+  },
+  "programme_countries": {
+    "type": "array",
+    "description": "Countries where the organisation works or runs programmes, as named in the report. If the report names no country besides the home country, list the home country of the organisation.",
+    "items": {
+      "type": "string"
+    }
+  },
+  "headline_activities": {
+    "type": "array",
+    "description": "Three to five headline activities of the organisation during the period, each a short phrase in English. Never include the name of any person in any phrase.",
+    "items": {
+      "type": "string"
+    }
+  }
+}

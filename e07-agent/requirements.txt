@@ -1,0 +1,12 @@
+# Packages the notebook installs in its first cell (%pip install -U -q ...). No other pins were used in the recording.
+# Pin that matters: mcp<2. mcp 2.x changed the type of read_timeout_seconds (a number instead of a timedelta),
+# and the notebook passes a timedelta.
+mlflow[databricks]>=3.14
+databricks-agents
+unitycatalog-ai[databricks]
+databricks-sdk
+databricks-openai
+mcp<2
+httpx
+openai
+nest_asyncio
