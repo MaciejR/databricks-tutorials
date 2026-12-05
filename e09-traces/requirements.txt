@@ -1,0 +1,13 @@
+# Packages the Episode 7 notebook already installs. E09 adds no extra pin and no new %pip line.
+# Pin that matters: mcp<2. mcp 2.x changed the type of read_timeout_seconds (a number instead of a timedelta),
+# and the E07 notebook passes a timedelta. The E09 cells reuse that environment.
+# Traces stored in Unity Catalog need a recent MLflow 3 (mlflow[databricks]>=3.14, as in E08).
+mlflow[databricks]>=3.14
+databricks-agents
+unitycatalog-ai[databricks]
+databricks-sdk
+databricks-openai
+mcp<2
+httpx
+openai
+nest_asyncio
