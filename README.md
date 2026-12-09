@@ -1,6 +1,6 @@
-# Databricks Free Edition tutorials
+# Databricks tutorials
 
-Companion code for a hands-on blog series. We build a Support Copilot on Databricks Free Edition, one episode at a time, mostly with Genie Code in Agent mode. Each folder holds what the matching post asks you to use: data, skills, prompts and a reference SQL fallback for when the agent's output differs from ours.
+Companion code for a hands-on blog series. We build a Support Copilot on Databricks, one episode at a time, mostly with Genie Code in Agent mode. Each folder holds what the matching post asks you to use: data, skills, prompts and a reference SQL fallback for when the agent's output differs from ours.
 
 | Episode | Folder | What's inside |
 |---|---|---|
@@ -13,10 +13,11 @@ Companion code for a hands-on blog series. We build a Support Copilot on Databri
 | E7: The agent (search, tools, Genie, citations) | [e07-agent/](e07-agent/) | Fourth Charity Lens episode: Genie Code prompts (prompts/), the view and the three Unity Catalog functions (sql/), the agent notebook with the AI Search, function and Genie One MCP tools (notebook/), attribution for the five CC BY-SA reports. No report files and no report text |
 | E8: Is the agent any good? (evaluating the Charity Lens agent) | [e08-evaluation/](e08-evaluation/) | Fifth Charity Lens episode: the 24-question test set (prompts/eval_set.json), the Genie Code prompts (prompts/), the evaluation notebook with predict_fn, three code scorers, four judges, and the before/after comparison (notebook/), attribution for the five CC BY-SA reports. No report files and no report text |
 | E9: See inside the agent (traces, grants, system tables) | [e09-traces/](e09-traces/) | Sixth Charity Lens episode: the Genie Code prompts (prompts/), one notebook with the cells of the four clips: Episode 8 traces read back, traces stored in Unity Catalog and queried with SQL, read-only permission checks with the app's GRANT script printed and not run, and cost and audit counts from the system tables, plus attribution for the five CC BY-SA reports. No report files and no report text |
+| E10: Charity Lens as a Databricks App | [e10-app/](e10-app/) | Seventh and last Charity Lens episode: the FastAPI app that runs the agent with its own identity (app/), the cells that fix the 1,500-character cut, grant and revoke for the app's identity and read what an outsider sees (notebook/), the Genie Code prompts (prompts/), and attribution for the five CC BY-SA reports. No report files and no report text |
 
-## How to use it with Databricks Free Edition
+## How to use it with Databricks
 
-1. Sign up for [Databricks Free Edition](https://www.databricks.com/learn/free-edition). Serverless compute and the starter SQL warehouse are all we need.
+1. Sign up for Databricks (see the [Databricks sign-up page](https://www.databricks.com/learn/free-edition)). Serverless compute and the starter SQL warehouse are all we need.
 2. Create the schema and volume once:
    ```sql
    CREATE SCHEMA IF NOT EXISTS workspace.support_copilot;

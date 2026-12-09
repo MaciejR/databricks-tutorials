@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+databricks-sdk>=0.60
+openai
+httpx
+mcp<2

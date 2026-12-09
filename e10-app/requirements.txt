@@ -1,0 +1,10 @@
+# Packages the notebook cells of E10 use: the Episode 7 notebook environment, plus requests (cell 7).
+# The app has its own list in app/requirements.txt.
+# Pin that matters: mcp<2 (mcp 2.x changed the type of read_timeout_seconds; the E07 notebook passes a timedelta).
+databricks-sdk
+databricks-openai
+mcp<2
+httpx
+openai
+nest_asyncio
+requests
