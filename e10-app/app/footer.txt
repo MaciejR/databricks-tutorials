@@ -1,0 +1,7 @@
+Reports: annual reports of Wikimedia Australia (2019-20), Wikimedia Canada (2025), Wikimedia Foundation (2024-25), Wikimedia Polska (2025) and Wikimedia UK (2015-16), CC BY-SA 4.0. Figures extracted by us, not endorsed by the organisations.
+Registers:
+- Charity Commission for England and Wales (public register extract). Contains public sector information licensed under the Open Government Licence v3.0. Licence: OGL-UK-3.0.
+- Canada Revenue Agency (T3010 registered charity information). Contains information licensed under the Open Government Licence – Canada. Licence: OGL-Canada-2.0.
+- Australian Charities and Not-for-profits Commission (ACNC) Charity Register, data.gov.au. Source: Australian Charities and Not-for-profits Commission (ACNC), data.gov.au, CC BY 3.0 AU. Licence: CC-BY-3.0-AU.
+- U.S. Internal Revenue Service (Exempt Organizations BMF, e-Postcard index, 990 sample). Source: U.S. Internal Revenue Service, irs.gov. Not endorsed by the IRS. Licence: US-Government-Work.
+- Narodowy Instytut Wolności – CRSO (wykaz OPP, dane.gov.pl); Ministry of Justice KRS Open API (sample). Źródło / Source: Narodowy Instytut Wolności – CRSO (dane.gov.pl), CC0 1.0; Ministerstwo Sprawiedliwości, Krajowy Rejestr Sądowy (Open API), processed sample obtained 25 Oct 2026. Licence: CC0-1.0 (wykaz); KRS Open Data Act reuse.
