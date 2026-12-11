@@ -4,3 +4,4 @@ databricks-sdk>=0.60
 openai
 httpx
 mcp<2
+mlflow>=3.14

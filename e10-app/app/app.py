@@ -1,5 +1,6 @@
 """Charity Lens app: one question box; the agent loop runs as the app itself."""
 
+import html
 import os
 import time
 
@@ -10,7 +11,18 @@ from pydantic import BaseModel
 
 import agent
 
+answer = agent.answer
+if os.environ.get('MLFLOW_EXPERIMENT_ID'):           # from the experiment resource in app.yaml
+    import mlflow
+    import tracing
+    mlflow.set_tracking_uri('databricks')
+    mlflow.set_experiment(experiment_id=os.environ['MLFLOW_EXPERIMENT_ID'])
+    answer = tracing.instrument(agent)                 # Episode 9 rules: metadata-only spans
+
 app = FastAPI(title='Charity Lens')
+
+_FOOTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'footer.txt')
+ATTRIBUTION = open(_FOOTER, encoding='utf-8').read().strip()   # written by make_footer.py from Unity Catalog tags
 
 
 class AskBody(BaseModel):
@@ -34,7 +46,7 @@ PAGE = '''<!doctype html>
   table { border-collapse: collapse; margin: .8rem 0; width: 100%; }
   th, td { border: 1px solid #ccc; padding: .3rem .5rem; text-align: left;
            font-size: .9rem; }
-  footer { margin-top: 2rem; color: #888; font-size: .75rem; }
+  footer { margin-top: 2rem; color: #888; font-size: .75rem; white-space: pre-line; }
 </style>
 </head>
 <body>
@@ -47,10 +59,7 @@ PAGE = '''<!doctype html>
 <div id="status"></div>
 <div id="answer"></div>
 <div id="table"></div>
-<footer>Sources: annual reports of Wikimedia Australia (2019-20), Wikimedia Canada (2025),
-Wikimedia Foundation (2024-25), Wikimedia Polska (2025) and Wikimedia UK (2015-16),
-CC BY-SA 4.0. Figures extracted by us, not endorsed by the organisations.
-Register data: national charity registers, see the repository ATTRIBUTION.md.</footer>
+<footer>__ATTRIBUTION__</footer>
 <script>
 const $ = id => document.getElementById(id);
 
@@ -114,14 +123,14 @@ $('check').addEventListener('click', check);
 
 @app.get('/', response_class=HTMLResponse)
 def home():
-    return PAGE
+    return PAGE.replace('__ATTRIBUTION__', html.escape(ATTRIBUTION))
 
 
 @app.post('/api/ask')
 def api_ask(body: AskBody):
     start = time.monotonic()
     try:
-        result = agent.answer(body.question)
+        result = answer(body.question, source='app') if answer is not agent.answer else answer(body.question)
     except Exception as e:
         return {'answer': agent.scrub_error('Error: ' + str(e), limit=300), 'calls': []}
     result['seconds'] = round(time.monotonic() - start, 1)
